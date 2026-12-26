@@ -1,8 +1,7 @@
-# Automotive-ADAS-Active-Saftey-ECU-
-An embedded Advanced Driver Assistance System (ADAS) ECU developed on an STM32 ARM Cortex-M microcontroller. Integrates ultrasonic distance measurement, dual-IR lane departure tracking, asynchronous ambient light sensing via hardware external interrupts (EXTI), and real-time SSD1306 OLED telemetry.
+
 # STM32 Automotive ADAS & Active Safety ECU
 
-An embedded Advanced Driver Assistance System (ADAS) ECU prototype developed on an STM32 ARM Cortex-M microcontroller. The system handles real-time proximity detection, lane departure tracking, ambient light sensing via external interrupts (EXTI), and real-time OLED telemetry rendering.
+An embedded Advanced Driver Assistance System (ADAS) ECU prototype developed on an STM32F103C8 Blue Pill (ARM Cortex-M3, bluepill_f103c8) microcontroller. The system handles real-time proximity detection, lane departure tracking, ambient light sensing via external interrupts (EXTI), and real-time OLED telemetry rendering.
 
 ## 📌 Key Features
 
@@ -30,7 +29,7 @@ An embedded Advanced Driver Assistance System (ADAS) ECU prototype developed on 
 
 ## 💻 Tech Stack & Tools
 
-* **Target Microcontroller:** STM32 (ARM Cortex-M core)
+* **Target Microcontroller:** STM32F103C8 Blue Pill (ARM Cortex-M3, bluepill_f103c8) 
 * **Framework:** Arduino Core for STM32 / PlatformIO
 * **Languages:** Embedded C / C++
 * **Libraries:** `Adafruit_SSD1306`, `Adafruit_GFX`, `Wire`
@@ -42,6 +41,6 @@ An embedded Advanced Driver Assistance System (ADAS) ECU prototype developed on 
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/harshavardhan-estd/Automotive-ADAS-Active-Safety-ECU-STM32.git
-   cd Automotive-ADAS-Active-Safety-ECU-STM32
+   git clone https://github.com/harshavardhan-estd/stm32-automotive-adas-ecu.git
+   cd stm32-automotive-adas-ecu
    ```
